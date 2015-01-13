@@ -1,3 +1,1 @@
-# Quizit
-***
-## ¿Que es Quizit?
+-
