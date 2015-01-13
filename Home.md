@@ -1,8 +1,21 @@
-# Quizit
+# Quizit 
 ***
 ## ¿Que es Quizit?
-Quizit es una aplicación educativa gamificada, el juego consta de varios niveles, que hemos de ir superando respondiendo a las preguntas correctamente. Una vez respondidas las 6 preguntas de las distintas categorías que encontramos en el juego podremos optar a la pregunta final, la cual es importante para pasar al siguiente nivel, en caso contrario nuestro personaje (monstruo) retrocederá a la ultima casilla. Hay infinidad de preguntas de todo tipo y también posibles respuestas a cada pregunta, pues cada "test" constaría de 4 preguntas, de ellas solo una(o dos) son correctas
+Quizit es una aplicación educativa gamificada de acceso a todos los públicos, de acceso por usuario con base de datos remota con registro mediante facebook o correo electrónico. Su modo de juego lo diferencia del resto ya que consta de diferentes cualidades, con nuestra aplicación podrás:
 
+-Tendremos monstruos como avatares, estos disponen de niveles, habilidades y atributos únicos que nos ayudaran en el desarrollo del juego.
+-Monedas como recurso del juego, que obtendremos avanzando y resolviendo preguntas exitosamente.
+-Gamificacion única con distintos tipos de preguntas, categorías y un nuevo modo de juego por pantallas y casillas con diferentes posibilidades.
+-Podremos compartir puntuaciones con el resto de jugadores, para desarrollar una competencia sana.
+-Modo multijugador, donde jugaremos contra rivales que nos pondrán obstáculos para responder la pregunta (POSIBLE)
+-Redes sociales: Podrás logearte mediante facebook, también podremos compartir nuestro avance por los diferentes medios.
+
+
+El juego consta de varios niveles, que hemos de ir superando respondiendo a las preguntas correctamente. Una vez respondidas las 6 preguntas especiales de las distintas categorías que encontramos en el juego podremos optar a la pregunta final, la cual es importante para pasar al siguiente nivel, en caso contrario nuestro personaje (monstruo) retrocederá a la ultima casilla. Hay infinidad de preguntas de todo tipo y también posibles respuestas a cada pregunta, pues cada "test" constaría de 1 pregunta y 4 respuestas, de ellas solo una(o dos) son correctas.
+
+Por cada casilla encontraremos una pregunta, y responderla correctamente llevara el avance a la siguiente casilla, al resolver con éxito la pregunta, obtendremos distintos premios.
+* Ganaremos experiencia, que nos permitira subir de nivel y tener acceso a monstruos con mejores habilidades.
+* Obtendremos objetos especiales, que nos permitiran habilitar "consejos" o "ayudas" en las preguntas que elijamos.
 
 
 
