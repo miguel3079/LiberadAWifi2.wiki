@@ -4,7 +4,7 @@
 
 
 ### Avatares y monstruos
-<img align="center" width="400px" height="350px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0WUxCM3&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=imagenmonstruos1.png&fid=0WUxCM3"></img>
+<img align="middle" width="400px" height="350px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0WUxCM3&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=imagenmonstruos1.png&fid=0WUxCM3"></img>
 
 
 
