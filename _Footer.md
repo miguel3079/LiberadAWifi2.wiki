@@ -1,1 +1,3 @@
->aaaaaaaaaa
+Contribución al proyecto:
+* Issam Natour
+* Miguel Martin
