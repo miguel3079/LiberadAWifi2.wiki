@@ -8,9 +8,9 @@ Quizit es una aplicación educativa gamificada de acceso a todos los públicos, 
 * Gamificacion única con distintos tipos de preguntas, categorías y un nuevo modo de juego por pantallas y casillas con diferentes posibilidades.
 * Podremos compartir puntuaciones con el resto de jugadores, para desarrollar una competencia sana.
 * Modo multijugador, donde jugaremos contra rivales que nos pondrán obstáculos para responder la pregunta (POSIBLE)
-* Redes sociales: Podrás logearte mediante facebook, también podremos compartir nuestro avance por los diferentes medios.
+* Redes sociales: Podrás logearte mediante facebook, también podremos compartir nuestro avance por los diferentes medios.(POSIBLE)
 
-
+### Desarrollo del juego
 El juego consta de varios niveles, que hemos de ir superando respondiendo a las preguntas correctamente. Una vez respondidas las 6 preguntas especiales de las distintas categorías que encontramos en el juego podremos optar a la pregunta final, la cual es importante para pasar al siguiente nivel, en caso contrario nuestro personaje (monstruo) retrocederá a la ultima casilla. Hay infinidad de preguntas de todo tipo y también posibles respuestas a cada pregunta, pues cada "test" constaría de 1 pregunta y 4 respuestas, de ellas solo una(o dos) son correctas.
 
 Por cada casilla encontraremos una pregunta, y responderla correctamente llevara el avance a la siguiente casilla, al resolver con éxito la pregunta, obtendremos distintos premios.
