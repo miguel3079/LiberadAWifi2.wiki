@@ -1,1 +1,1 @@
-<a href="https://github.com/miguel3079/LiberadAWifi2/wiki"><img src="https://lh4.googleusercontent.com/4AtPkYQDMN6TJcdC4YDwX1fmdHoJpg5qLCP0IPT__aNn7IdZ8GjvA8xvk_FVKdL4sutH5vdduRc=w1342-h547"/></a>
+.
