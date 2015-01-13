@@ -1,5 +1,9 @@
 <style>
-.imagenes{align:center;}
+.imagenes{
+display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
 </style>
 # Moqups de la aplicacion
 
