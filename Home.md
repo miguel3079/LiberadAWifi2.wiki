@@ -14,7 +14,10 @@ Quizit es una aplicación educativa gamificada de acceso a todos los públicos, 
 El juego consta de varios niveles, que hemos de ir superando respondiendo a las preguntas correctamente. Una vez respondidas las 6 preguntas especiales de las distintas categorías que encontramos en el juego podremos optar a la pregunta final, la cual es importante para pasar al siguiente nivel, en caso contrario nuestro personaje (monstruo) retrocederá a la ultima casilla. Hay infinidad de preguntas de todo tipo y también posibles respuestas a cada pregunta, pues cada "test" constaría de 1 pregunta y 4 respuestas, de ellas solo una(o dos) son correctas.
 
 Por cada casilla encontraremos una pregunta, y responderla correctamente llevara el avance a la siguiente casilla, al resolver con éxito la pregunta, obtendremos distintos premios.
-* Ganaremos experiencia, que nos permitira subir de nivel y tener acceso a monstruos con mejores habilidades.
-* Obtendremos objetos especiales, que nos permitiran habilitar "consejos" o "ayudas" en las preguntas que elijamos.
+* Ganaremos experiencia, que nos permitirá subir de nivel y tener acceso a monstruos con mejores habilidades.
+* Obtendremos objetos especiales, que nos permitirán habilitar "consejos" o "ayudas" en las preguntas que elijamos.
 
-
+## Requisitos
+A detallaremos los requisitos mínimos que ha de tener Quizit, recordamos que el desarrollo sera en android
+## Api mínima
+* La API mínima de android será la Api 14, con esto podremos correr nuestra app en el 88% de aplicaciones
