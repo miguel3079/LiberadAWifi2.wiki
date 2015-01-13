@@ -1,8 +1,3 @@
-<style>
-.imagenes{
-}
-
-</style>
 # Moqups de la aplicacion
 
 ## Pantallas de la app
