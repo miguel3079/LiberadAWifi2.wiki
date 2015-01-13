@@ -28,3 +28,5 @@ Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
 * Modificar contenido de almacenamiento externo: con WRITE_EXTERNAL_STORAGE y READ_EXTERNAL_STORAGE completamos el permiso
 * Permiso de Motorización: para recibir datos del juego
 * Habilitar acceso a almacenamiento protegido
+
+<img src="https://lh4.googleusercontent.com/4AtPkYQDMN6TJcdC4YDwX1fmdHoJpg5qLCP0IPT__aNn7IdZ8GjvA8xvk_FVKdL4sutH5vdduRc=w1342-h547"></img>
