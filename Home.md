@@ -19,8 +19,10 @@ Por cada casilla encontraremos una pregunta, y responderla correctamente llevara
 
 ## Requisitos
 A detallaremos los requisitos mínimos que ha de tener Quizit, recordamos que el desarrollo sera en android
-###Api mínima
-* La API mínima de android será la Api 14, con esto podremos correr nuestra app en el 88% de aplicaciones
+### Api mínima
+* Requisitos mínimos de sistema operativo -> Android
+* Requisitos mínimos de versión Android -> 4.0 API 14 “JellyBean” con esto podremos correr nuestra app en el 88% de dispositivos
+* Requisitos máximo de versión Android ->  5.0 API 21 “Lolli Pop”
 
 ### Permisos
 Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
