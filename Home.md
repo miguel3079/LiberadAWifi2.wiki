@@ -21,9 +21,10 @@ Por cada casilla encontraremos una pregunta, y responderla correctamente llevara
 A detallaremos los requisitos mínimos que ha de tener Quizit, recordamos que el desarrollo sera en android
 ###Api mínima
 * La API mínima de android será la Api 14, con esto podremos correr nuestra app en el 88% de aplicaciones
+
 ### Permisos
 Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
-*INTERNET: requisito para conectarse a internet, nuestra base de datos es remota.
-*Modificar contenido de almacenamiento externo: con WRITE_EXTERNAL_STORAGE y READ_EXTERNAL_STORAGE completamos el permiso
+* INTERNET: requisito para conectarse a internet, nuestra base de datos es remota.
+* Modificar contenido de almacenamiento externo: con WRITE_EXTERNAL_STORAGE y READ_EXTERNAL_STORAGE completamos el permiso
 * Permiso de Motorización: para recibir datos del juego
 * Habilitar acceso a almacenamiento protegido
