@@ -18,4 +18,4 @@ Hemos pensado introducir las siguientes pantallas al juego, las cuales pueden se
 
 ### Paleta de colores
 
-NO/DATA
+<div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=092Z6Tl&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Paleta.png&fid=092Z6Tl"></img></div>
