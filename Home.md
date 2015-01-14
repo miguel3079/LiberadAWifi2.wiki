@@ -3,7 +3,7 @@
 
 <div align="center"><img width="320px" height="310px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=092Z6Tl&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=lOGO%20MOVIL.png&fid=092Z6Tl"></img></div>
 ## ¿Que es QIZit?
-QIZites una aplicación educativa gamificada de acceso a todos los públicos, de acceso por usuario con base de datos remota con registro mediante facebook o correo electrónico. Su modo de juego lo diferencia del resto ya que consta de diferentes cualidades, con nuestra aplicación podrás:
+QIZit una aplicación educativa gamificada de acceso a todos los públicos, de acceso por usuario con base de datos remota con registro mediante facebook o correo electrónico. Su modo de juego lo diferencia del resto ya que consta de diferentes cualidades, con nuestra aplicación podrás:
 
 * Tendremos monstruos como avatares, estos disponen de niveles, habilidades y atributos únicos que nos ayudaran en el desarrollo del juego.
 * Monedas como recurso del juego, que obtendremos avanzando y resolviendo preguntas exitosamente.
