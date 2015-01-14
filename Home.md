@@ -31,8 +31,8 @@ A detallaremos los requisitos mínimos que ha de tener QIZit, recordamos que el 
 Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
 * INTERNET: requisito para conectarse a internet, nuestra base de datos es remota.
 * Modificar contenido de almacenamiento externo: con WRITE_EXTERNAL_STORAGE y READ_EXTERNAL_STORAGE completamos el permiso
-* Permiso de Motorización: para recibir datos del juego
-* Habilitar acceso a almacenamiento protegido
+* Permiso de Monitorización: para recibir datos del juego
+
 
 ## Pruebas
 Las pruebas se desarrollaran en los siguientes aparatos moviles:
