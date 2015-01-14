@@ -28,7 +28,7 @@
 <div align="center"><img width="800px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=juego3.png&fid=0weOL9e"></img></div>
 
 ## Tienda
-<div align="center"><img width="800px" height="420px" src="https://docs.google.com/drawings/d/1flsHHiIJWeDP8B7qYx0dSkjLGv4rBk4dS5QWTkrI9t0/pub?w=960&h=720"></img></div>
+<div align="center"><img width="800px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Screen%201.png&fid=0weOL9e"></img></div>
 
 ## Mi monstruo
 
