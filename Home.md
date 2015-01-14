@@ -32,6 +32,7 @@ Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
 * INTERNET: requisito para conectarse a internet, nuestra base de datos es remota.
 * Modificar contenido de almacenamiento externo: con WRITE_EXTERNAL_STORAGE y READ_EXTERNAL_STORAGE completamos el permiso
 * Permiso de Monitorización: para recibir datos del juego
+* Compras integradas
 
 
 ## Pruebas
@@ -48,3 +49,12 @@ Virtuales:
 <br>
 * Tablet android
 * Nexus 5
+<br>
+<br>
+
+### Paleta de colores y fuente
+
+<div align="center"><img width="346px" height="44px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=092Z6Tl&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Paleta.png&fid=092Z6Tl"></img></div>
+<br>
+* Fuente ROBOTO
+<div align="center"><img width="446px" height="360px" src="http://img.xatakandroid.com/2013/03/Roboto-sample.jpg"></img></div>
