@@ -1,7 +1,7 @@
 # Quizit 
 ***
 
-<div align="center"><img width="400px" height="350px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0GJlCYC&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=lOGO%20MOVIL.png&fid=0GJlCYC"></img></div>
+<div align="center"><img width="320px" height="310px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0GJlCYC&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=lOGO%20MOVIL.png&fid=0GJlCYC"></img></div>
 ## ¿Que es Quizit?
 Quizit es una aplicación educativa gamificada de acceso a todos los públicos, de acceso por usuario con base de datos remota con registro mediante facebook o correo electrónico. Su modo de juego lo diferencia del resto ya que consta de diferentes cualidades, con nuestra aplicación podrás:
 
