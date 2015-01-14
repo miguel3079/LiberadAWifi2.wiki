@@ -35,7 +35,7 @@
 <div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Mi_monstruo.png&fid=0weOL9e"></img></div>
 
 ## Habilidades del juego
-<div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=habilidades.png&fid=0weOL9e"></img></div>
+<div align="center"><img width="600px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=habilidades.png&fid=0weOL9e"></img></div>
 
 ## Avatares y monstruos
 <div align="center"><img width="400px" height="350px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0WUxCM3&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=imagenmonstruos1.png&fid=0WUxCM3"></img></div>
