@@ -23,3 +23,6 @@
 ### Login
 
 <div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0NjlI7D&fid=0NjlI7D&ep=LS0tLQ==&open=normal"></img></div>
+
+### Registro nuevo usuario
+<div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0GJlCYC&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Registrarse.png&fid=0GJlCYC"></img></div>
