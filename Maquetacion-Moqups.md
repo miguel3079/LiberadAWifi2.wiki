@@ -13,11 +13,11 @@
 
 ## Menú
 
-<div align="center"><img width="800px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Menu.png&fid=0weOL9e"></img></div>
+<div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Menu.png&fid=0weOL9e"></img></div>
 
 ## Juego opción 1
 
-<div align="center"><img width="800px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=juego1.png&fid=0weOL9e"></img></div>
+<div align="center"><img width="400px" height="420px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=0weOL9e&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=juego1.png&fid=0weOL9e"></img></div>
 
 ## Juego opción 2
 
