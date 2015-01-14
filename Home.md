@@ -36,16 +36,15 @@ Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
 
 ## Pruebas
 Las pruebas se desarrollaran en los siguientes aparatos moviles:
-<br>
-<br>
+</br>
+</br>
 Fisicos:
-<br>
+</br>
 * Samsung galaxy S4 mini
 * Bq acuaris 5
 * Tablet cedida por Carlos
-<br>
-<br>
+</br>
 Virtuales:
-<br>
+</br>
 * Tablet android
 * Nexus 5
