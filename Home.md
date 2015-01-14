@@ -31,3 +31,9 @@ Para que funcione correctamente, nuestra app debe tener los siguientes permisos:
 * Modificar contenido de almacenamiento externo: con WRITE_EXTERNAL_STORAGE y READ_EXTERNAL_STORAGE completamos el permiso
 * Permiso de Motorización: para recibir datos del juego
 * Habilitar acceso a almacenamiento protegido
+
+## Pruebas
+Las pruebas se desarrollaran en los siguientes aparatos moviles:
+* Samsung galaxy S4 mini
+* Bq acuaris 5
+* Tablet cedida por Carlos
