@@ -16,6 +16,3 @@ Hemos pensado introducir las siguientes pantallas al juego, las cuales pueden se
 * Pantalla de La tienda
 * Pantalla "Mi perfil de usuario"
 
-### Paleta de colores
-
-<div align="center"><img width="346px" height="44px" src="http://natour.myqnapcloud.com:8085/share.cgi?ssid=092Z6Tl&openfolder=normal&ep=LS0tLQ==&path=%2F&filename=Paleta.png&fid=092Z6Tl"></img></div>
