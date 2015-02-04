@@ -1,5 +1,5 @@
 Finalizado el login con Parse usuario normal, usuario facebook y usuario Twitter.
-Creación de las diferentes pantallas de la aplicación: Login, registro, Menu(Home), Ranking, Ajustes, Menu lateral
+Creación de las diferentes pantallas de la aplicación: Login, registro, Menu(Home), Ranking, Ajustes, Menu lateral y ventana dialogo.
 
 ** Los cambios realizados en la aplicación se basan en el estilo de la interfaz, mejorando fondos, imagenes en botones etc.
 Ventana de Login:
@@ -25,6 +25,10 @@ Ventana del Ranking:
 Ventana de ajustes:
 
 ![](https://docs.google.com/drawings/d/1vfua7Cc7xGk-06XnmxgAS90BRIjkSahZR-E7vAb4Rsw/pub?w=960&h=720)
+
+Ventana dialogo:
+
+![](https://docs.google.com/drawings/d/1QqcEQ0r186AcHaxLdn257DY8gHp3OXjxyYuSjBV5AiM/pub?w=960&h=720)
 
 Ventana login Facebook:
 
