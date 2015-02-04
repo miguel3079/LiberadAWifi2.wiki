@@ -10,9 +10,13 @@ Ventana de registro:
 
 ![](https://docs.google.com/drawings/d/12ksT4eFPIJu_B1UHwH-AXyAP7G39_aFuv9D4-lQnurw/pub?w=960&h=720)
 
-Ventana de Menu(Home):
+Ventana de Menú(Home):
 
 ![](https://docs.google.com/drawings/d/11TO5OkOsFPNKeDPcpsHfJVBYtunsI95HFdJciCYb6iE/pub?w=960&h=720)
+
+Menú Lateral:
+
+![](https://docs.google.com/drawings/d/1woIPtHpTSmJx-AcgyZIJrBZObZ199PA-WvS3dZbO054/pub?w=960&h=720)
 
 Ventana del Ranking:
 
