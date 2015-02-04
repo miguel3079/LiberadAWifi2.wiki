@@ -1,3 +1,9 @@
+** QR de la aplicación **
+
+![](https://docs.google.com/drawings/d/1DkuwKTPxsOVx-xypT7SMXz-JtHIKdV6zrMFZjV3oF-c/pub?w=960&h=720)
+
+
+
 ·Finalizado el login con Parse usuario normal, usuario facebook y usuario Twitter.
 Creación de las diferentes pantallas de la aplicación: Login, registro, Menu(Home), Ranking, Ajustes, Menu lateral y ventana dialogo.
 
