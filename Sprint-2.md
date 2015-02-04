@@ -1,3 +1,7 @@
+Finalizado el login con Parse usuario normal, usuario facebook y usuario Twitter.
+Creación de las diferentes pantallas de la aplicación: Login, registro, Menu(Home), Ranking, Ajustes, Menu lateral
+
+
 Ventana de Login:
 
 ![](https://docs.google.com/drawings/d/1hgTM_tCvCOwx1psFg4GyRaxYBiLqdaZ5QV8R7xtx2Tk/pub?w=960&h=720)
@@ -6,7 +10,7 @@ Ventana de registro:
 
 ![](https://docs.google.com/drawings/d/12ksT4eFPIJu_B1UHwH-AXyAP7G39_aFuv9D4-lQnurw/pub?w=960&h=720)
 
-Ventana de Menu:
+Ventana de Menu(Home):
 
 ![](https://docs.google.com/drawings/d/11TO5OkOsFPNKeDPcpsHfJVBYtunsI95HFdJciCYb6iE/pub?w=960&h=720)
 
