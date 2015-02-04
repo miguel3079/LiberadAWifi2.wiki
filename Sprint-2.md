@@ -1,6 +1,6 @@
 ** QR de la aplicación **
 
-![](https://docs.google.com/drawings/d/1us0bEW7PU4QFHq1HGTDUsz01jACsrgRf5-losmlqkE0/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/16448m0ux8THqIvBYLut1f6lnWgsIUAkzB-sXTKe8_gI/pub?w=960&h=720)
 
 
 
