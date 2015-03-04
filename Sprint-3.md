@@ -1,0 +1,2 @@
+-Creación de una base de datos para las preguntas y respuestas, la pantalla de juego recoje las preguntas y las respuestas de la base de datos.
+-Creación de Splash, ventana de juego, ventana premios, puntuación, mapa de juego, notificaciones, 
