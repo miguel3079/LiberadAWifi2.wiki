@@ -52,6 +52,6 @@ Ventana login Twitter:
 
 Enlace a la Rama del Proyecto:
 
-![](https://github.com/miguel3079/LiberadAWifi2)
+https://github.com/miguel3079/LiberadAWifi2
 
 
