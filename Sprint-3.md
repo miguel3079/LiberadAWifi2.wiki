@@ -28,7 +28,7 @@ Menú Lateral:*****
 
 Pantalla de Juego:****
 
-
+![](https://docs.google.com/drawings/d/1qqNQ2gy1SL6OeTpk7-Z7Da8LBGUY7_oSS1zTY7_hoko/pub?w=960&h=720)
 
 Ventana del Ranking:
 
