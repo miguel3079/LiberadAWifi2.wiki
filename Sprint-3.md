@@ -1,6 +1,6 @@
 ** QR de la aplicación **
 
-![](https://docs.google.com/drawings/d/1p59BXAnr5Mlz4_y7u-ZK6uXRqHBKgKg0o3D_pNI165g/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1WZFPiC3hgWm5994b1UugtSR8nQ4A0xg528-w-dVNEXw/pub?w=960&h=720)
 
 Link de descarga: https://docs.google.com/file/d/0B9zE5xSL7k_RalQ3SEJmZzZVeEE/edit
 
