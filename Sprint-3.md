@@ -1,6 +1,6 @@
 ** QR de la aplicación **
 
-![](https://docs.google.com/drawings/d/16448m0ux8THqIvBYLut1f6lnWgsIUAkzB-sXTKe8_gI/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/105eepkn4DzKcN7QM4BnqUqGEeapZRFvm6TVbLJti6Lg/pub?w=960&h=720)
 
 -Creación de una base de datos para las preguntas y respuestas, la pantalla de juego recoge las preguntas y las respuestas de la base de datos.
 
