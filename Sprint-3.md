@@ -22,13 +22,17 @@ Ventana de Menú(Home):
 
 ![](https://docs.google.com/drawings/d/11TO5OkOsFPNKeDPcpsHfJVBYtunsI95HFdJciCYb6iE/pub?w=960&h=720)
 
-Menú Lateral:*****
+Menú Lateral:
 
-![](https://docs.google.com/drawings/d/1woIPtHpTSmJx-AcgyZIJrBZObZ199PA-WvS3dZbO054/pub?w=960&h=720)
+![](https://docs.google.com/drawings/d/1rqqPzNNoalwajTBp6J-TF218K95xQEf8xbu9vKeAh4E/pub?w=960&h=720)
 
 Pantalla de Juego:
 
 ![](https://docs.google.com/drawings/d/1qqNQ2gy1SL6OeTpk7-Z7Da8LBGUY7_oSS1zTY7_hoko/pub?w=960&h=720)
+
+Pantalla Compartir:
+
+![](https://docs.google.com/drawings/d/1pZqi3rNMKlNLdeeRZSLUlC9hl6PGtYR8tCwFulo1TNk/pub?w=960&h=720)
 
 Ventana del Ranking:
 
