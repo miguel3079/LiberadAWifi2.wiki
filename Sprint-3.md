@@ -2,6 +2,8 @@
 
 ![](https://docs.google.com/drawings/d/1p59BXAnr5Mlz4_y7u-ZK6uXRqHBKgKg0o3D_pNI165g/pub?w=960&h=720)
 
+Link de descarga: https://docs.google.com/file/d/0B9zE5xSL7k_RalQ3SEJmZzZVeEE/edit
+
 -Creación de una base de datos para las preguntas y respuestas, la pantalla de juego recoge las preguntas y las respuestas de la base de datos.
 
 -Creación de Splash, ventana de juego, ventana premios, puntuación, mapa de juego, notificaciones
