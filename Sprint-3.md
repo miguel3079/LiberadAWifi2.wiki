@@ -26,7 +26,7 @@ Menú Lateral:*****
 
 ![](https://docs.google.com/drawings/d/1woIPtHpTSmJx-AcgyZIJrBZObZ199PA-WvS3dZbO054/pub?w=960&h=720)
 
-Pantalla de Juego:****
+Pantalla de Juego:
 
 ![](https://docs.google.com/drawings/d/1qqNQ2gy1SL6OeTpk7-Z7Da8LBGUY7_oSS1zTY7_hoko/pub?w=960&h=720)
 
